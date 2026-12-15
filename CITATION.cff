@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "EcoDefender"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Jamshidi
+    given-names: Saeid
+  - family-names: Bellaïche
+    given-names: Martine
+  - family-names: Abdul Wahab
+    given-names: Omar
+preferred-citation:
+  type: article
+  title: "EcoDefender: Decision-Preserving Gated Autoencoder–Isolation Forest Detection for Energy-Proportional Intrusion Detection on IoT Edge Gateways"
+  authors:
+    - family-names: Jamshidi
+      given-names: Saeid
+    - family-names: Bellaïche
+      given-names: Martine
+    - family-names: Abdul Wahab
+      given-names: Omar
+  journal: "Under review"
+  year: 2026

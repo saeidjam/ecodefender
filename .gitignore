@@ -1,0 +1,20 @@
+# data and outputs are never committed
+data/
+runs/
+results/
+figures/
+*.npz
+*.csv
+!configs/**/*.csv
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# os
+.DS_Store

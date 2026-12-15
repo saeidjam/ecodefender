@@ -1,0 +1,10 @@
+numpy>=1.23
+scipy>=1.10
+pandas>=1.5
+scikit-learn>=1.2
+pyyaml>=6.0
+matplotlib>=3.6
+# optional
+# torch>=2.0          # GPU/CPU training backend (pip install .[torch])
+# statsmodels>=0.14   # mixed-effects model in Python (pip install .[stats])
+# smbus2>=0.4         # INA219 power sensor on Raspberry Pi (pip install .[pi])

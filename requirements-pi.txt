@@ -1,0 +1,7 @@
+# Minimal runtime for the Raspberry Pi gateway (inference + telemetry only).
+numpy>=1.23
+scipy>=1.10
+pandas>=1.5
+scikit-learn>=1.2
+pyyaml>=6.0
+smbus2>=0.4

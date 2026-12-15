@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecodefender"
+version = "1.0.0"
+description = "Decision-preserving gated autoencoder-isolation forest anomaly detection for energy-proportional intrusion detection on IoT edge gateways"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["intrusion detection", "IoT", "anomaly detection", "isolation forest", "autoencoder", "edge computing", "green security"]
+dependencies = ["numpy>=1.23", "scipy>=1.10", "pandas>=1.5", "scikit-learn>=1.2", "pyyaml>=6.0", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.0"]
+stats = ["statsmodels>=0.14"]
+pi = ["smbus2>=0.4"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+ecodefender = "ecodefender.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
